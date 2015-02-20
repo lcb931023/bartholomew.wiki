@@ -1,0 +1,1 @@
+http://www.foraker.com/backbone-js-organizational-patterns/
