@@ -9,6 +9,8 @@ http://thinkingonthinking.com/organizing-a-backbone-application/
 
 http://ricostacruz.com/backbone-patterns/#sub_views
 
+[Subview `delegateEvents` pattern](http://ianstormtaylor.com/rendering-views-in-backbonejs-isnt-always-simple/)
+
 
 
 (Planning? might dump Wordpress) (Update: We've dumped WordPress for now) Workflow modified from [whatwedo/gulp-wp-theme](https://github.com/whatwedo/gulp-wp-theme), which is a modification of [greypants/gulp-starter](https://github.com/greypants/gulp-starter).
